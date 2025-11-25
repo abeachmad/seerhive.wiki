@@ -14,6 +14,7 @@
 - [Testing](Testing) - Testing guide
 - [Deployment](Deployment) - Deploy to production
 - [FAQ](FAQ) - Common questions
+- [Contributing](Contributing) - Contribution guidelines
 
 ## 📊 What is SeerHive?
 
